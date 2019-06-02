@@ -74,4 +74,4 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
 | [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both :0 and legacy namespace |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via plugin |
-| [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | |
+| [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via plugin |
