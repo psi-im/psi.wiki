@@ -27,7 +27,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0070](https://xmpp.org/extensions/xep-0070.html) | Verifying HTTP Requests via XMPP | |
 | [0071](https://xmpp.org/extensions/xep-0071.html) | XHTML IM                     | |
 | [0077](https://xmpp.org/extensions/xep-0077.html) | In-Band Registration         | |
-| [0078](https://xmpp.org/extensions/xep-0078.html) | Non-SASL Authentication      | partial. to be dropped |
+| [0078](https://xmpp.org/extensions/xep-0078.html) | Non-SASL Authentication      | Partial; to be dropped |
 | [0080](https://xmpp.org/extensions/xep-0080.html) | Geolocation                  | |
 | [0082](https://xmpp.org/extensions/xep-0082.html) | Date Time Profiles           | |
 | [0084](https://xmpp.org/extensions/xep-0084.html) | User Avatars                 | |
@@ -52,16 +52,16 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0158](https://xmpp.org/extensions/xep-0158.html) | CAPTCHA Forms | |
 | [0163](https://xmpp.org/extensions/xep-0163.html) | Personal Eventing Protocol   | |
 | [0166](https://xmpp.org/extensions/xep-0166.html) | Jingle                       | |
-| [0167](https://xmpp.org/extensions/xep-0167.html) | Jingle RTP Sessions          | via psimedia library |
+| [0167](https://xmpp.org/extensions/xep-0167.html) | Jingle RTP Sessions          | via [psimedia](https://github.com/psi-im/psimedia) library |
 | [0172](https://xmpp.org/extensions/xep-0172.html) | User Nickname                | |
-| [0176](https://xmpp.org/extensions/xep-0176.html) | Jingle ICE-UDP Transport Method | only for rtp calls in psimedia |
+| [0176](https://xmpp.org/extensions/xep-0176.html) | Jingle ICE-UDP Transport Method | only for rtp calls in [psimedia](https://github.com/psi-im/psimedia) |
 | [0184](https://xmpp.org/extensions/xep-0184.html) | Message Delivery Receipts    | |
 | [0198](https://xmpp.org/extensions/xep-0198.html) | Stream Management            | |
 | [0199](https://xmpp.org/extensions/xep-0199.html) | Ping                         | |
 | [0202](https://xmpp.org/extensions/xep-0202.html) | Entity Time                  | |
 | [0203](https://xmpp.org/extensions/xep-0203.html) | Delayed Delivery             | |
 | [0221](https://xmpp.org/extensions/xep-0221.html) | Data Forms Media Element     | |
-| [0224](https://xmpp.org/extensions/xep-0224.html) | Attention                    | via plugin |
+| [0224](https://xmpp.org/extensions/xep-0224.html) | Attention                    | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/attentionplugin) |
 | [0231](https://xmpp.org/extensions/xep-0231.html) | Bits Of Binary               | |
 | [0232](https://xmpp.org/extensions/xep-0232.html) | Software Information         | |
 | [0234](https://xmpp.org/extensions/xep-0234.html) | Jingle File Transfer         | |
@@ -75,5 +75,5 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
 | [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both `:0` and legacy namespace |
-| [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via plugin |
-| [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via plugin |
+| [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
+| [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
