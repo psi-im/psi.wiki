@@ -5,8 +5,8 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0004](https://xmpp.org/extensions/xep-0004.html) | Data Forms                   | |
 | [0012](https://xmpp.org/extensions/xep-0012.html) | Last Activity                | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/extendedmenuplugin) |
 | [0016](https://xmpp.org/extensions/xep-0016.html) | Privacy Lists                | |
-| [0018](https://xmpp.org/extensions/xep-0018.html) | Invisible Presence           | Will be dropped |
-| [0020](https://xmpp.org/extensions/xep-0020.html) | Feature Negotiation          | Only leagcy FT |
+| [0018](https://xmpp.org/extensions/xep-0018.html) | Invisible Presence           | will be dropped |
+| [0020](https://xmpp.org/extensions/xep-0020.html) | Feature Negotiation          | only leagcy FT |
 | [0022](https://xmpp.org/extensions/xep-0022.html) | Message Events               | |
 | [0025](https://xmpp.org/extensions/xep-0025.html) | Jabber HTTP Polling          | |
 | [0027](https://xmpp.org/extensions/xep-0027.html) | Current OpenPGP Usage        | |
@@ -27,7 +27,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0070](https://xmpp.org/extensions/xep-0070.html) | Verifying HTTP Requests via XMPP | |
 | [0071](https://xmpp.org/extensions/xep-0071.html) | XHTML IM                     | |
 | [0077](https://xmpp.org/extensions/xep-0077.html) | In-Band Registration         | |
-| [0078](https://xmpp.org/extensions/xep-0078.html) | Non-SASL Authentication      | Partial; to be dropped |
+| [0078](https://xmpp.org/extensions/xep-0078.html) | Non-SASL Authentication      | partial; to be dropped |
 | [0080](https://xmpp.org/extensions/xep-0080.html) | Geolocation                  | |
 | [0082](https://xmpp.org/extensions/xep-0082.html) | Date Time Profiles           | |
 | [0084](https://xmpp.org/extensions/xep-0084.html) | User Avatars                 | |
@@ -74,6 +74,6 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
-| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both `:0` and legacy namespace; via [plugin](https://github.com/psi-im/plugins/tree/master/generic/httpuploadplugin) |
+| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | both `:0` and legacy namespace;<br> via [plugin](https://github.com/psi-im/plugins/tree/master/generic/httpuploadplugin) |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
