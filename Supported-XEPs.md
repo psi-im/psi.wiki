@@ -67,9 +67,10 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0234](https://xmpp.org/extensions/xep-0234.html) | Jingle File Transfer         | |
 | [0245](https://xmpp.org/extensions/xep-0245.html) | /me command                  | |
 | [0249](https://xmpp.org/extensions/xep-0249.html) | Direct MUC Invitations       | |
-| [0260](https://xmpp.org/extensions/xep-0260.html) | Jingle SOCKS5 Bytestreams Transport Method ||
+| [0260](https://xmpp.org/extensions/xep-0260.html) | Jingle SOCKS5 Bytestreams Transport Method | |
 | [0264](https://xmpp.org/extensions/xep-0264.html) |  Jingle Content Thumbnails ||
 | [0280](https://xmpp.org/extensions/xep-0280.html) | Message Carbons              | |
+| [0284](https://xmpp.org/extensions/xep-0284.html) | Shared XML Editing           | |
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
