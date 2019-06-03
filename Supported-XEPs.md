@@ -3,7 +3,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 |                                                   | XEP                          | Comment|
 | ------------------------------------------------- | ---------------------------- | ------ |
 | [0004](https://xmpp.org/extensions/xep-0004.html) | Data Forms                   | |
-| [0012](https://xmpp.org/extensions/xep-0012.html) | Last Activity                | |
+| [0012](https://xmpp.org/extensions/xep-0012.html) | Last Activity                | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/extendedmenuplugin) |
 | [0016](https://xmpp.org/extensions/xep-0016.html) | Privacy Lists                | |
 | [0018](https://xmpp.org/extensions/xep-0018.html) | Invisible Presence           | Will be dropped |
 | [0020](https://xmpp.org/extensions/xep-0020.html) | Feature Negotiation          | Only leagcy FT |
@@ -16,7 +16,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0045](https://xmpp.org/extensions/xep-0045.html) | Multi User Chat              | |
 | [0047](https://xmpp.org/extensions/xep-0047.html) | In-Band Bytestreams          | |
 | [0048](https://xmpp.org/extensions/xep-0048.html) | Bookmarks                    | |
-| [0049](https://xmpp.org/extensions/xep-0049.html) | Private XML Storage          | |
+| [0049](https://xmpp.org/extensions/xep-0049.html) | Private XML Storage          | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/storagenotesplugin) |
 | [0050](https://xmpp.org/extensions/xep-0050.html) | Ad-Hoc Commands              | |
 | [0054](https://xmpp.org/extensions/xep-0054.html) | VCard                        | |
 | [0055](https://xmpp.org/extensions/xep-0055.html) | Jabber Search                | |
@@ -58,7 +58,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0184](https://xmpp.org/extensions/xep-0184.html) | Message Delivery Receipts    | |
 | [0198](https://xmpp.org/extensions/xep-0198.html) | Stream Management            | |
 | [0199](https://xmpp.org/extensions/xep-0199.html) | Ping                         | |
-| [0202](https://xmpp.org/extensions/xep-0202.html) | Entity Time                  | |
+| [0202](https://xmpp.org/extensions/xep-0202.html) | Entity Time                  | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/extendedmenuplugin) |
 | [0203](https://xmpp.org/extensions/xep-0203.html) | Delayed Delivery             | |
 | [0221](https://xmpp.org/extensions/xep-0221.html) | Data Forms Media Element     | |
 | [0224](https://xmpp.org/extensions/xep-0224.html) | Attention                    | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/attentionplugin) |
@@ -74,6 +74,6 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
-| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both `:0` and legacy namespace |
+| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both `:0` and legacy namespace; via [plugin](https://github.com/psi-im/plugins/tree/master/generic/httpuploadplugin) |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
