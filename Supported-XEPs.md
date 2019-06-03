@@ -23,7 +23,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0059](https://xmpp.org/extensions/xep-0059.html) | Result Set Management        | |
 | [0060](https://xmpp.org/extensions/xep-0060.html) | Pubsub                       | |
 | [0065](https://xmpp.org/extensions/xep-0065.html) | SOCKS5 Bytestreams           | |
-| [0066](https://xmpp.org/extensions/xep-0066.html) | Out of Band Data             | jabber:x:oob only |
+| [0066](https://xmpp.org/extensions/xep-0066.html) | Out of Band Data             | `jabber:x:oob` only |
 | [0070](https://xmpp.org/extensions/xep-0070.html) | Verifying HTTP Requests via XMPP | |
 | [0071](https://xmpp.org/extensions/xep-0071.html) | XHTML IM                     | |
 | [0077](https://xmpp.org/extensions/xep-0077.html) | In-Band Registration         | |
@@ -74,6 +74,6 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
-| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both :0 and legacy namespace |
+| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | Both `:0` and legacy namespace |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via plugin |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via plugin |
