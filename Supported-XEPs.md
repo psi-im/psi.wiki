@@ -39,6 +39,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0100](https://xmpp.org/extensions/xep-0100.html) | Gateway Interaction          | |
 | [0107](https://xmpp.org/extensions/xep-0107.html) | User Mood                    | |
 | [0108](https://xmpp.org/extensions/xep-0108.html) | User Activity                | |
+| [0113](https://xmpp.org/extensions/xep-0113.html) | Simple Whiteboarding         | |
 | [0115](https://xmpp.org/extensions/xep-0115.html) | Entity Capabilities          | |
 | [0118](https://xmpp.org/extensions/xep-0118.html) | User Tune                    | |
 | [0128](https://xmpp.org/extensions/xep-0128.html) | Service Discovery Extensions | |
