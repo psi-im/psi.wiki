@@ -79,3 +79,4 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0372](https://xmpp.org/extensions/xep-0372.html) | References                   | |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
 | [0385](https://xmpp.org/extensions/xep-0385.html) | Stateless Inline Media Sharing (SIMS) | |
+| [0414](https://xmpp.org/extensions/xep-0414.html) | Cryptographic Hash Function Recommendations for XMPP | all of them |
