@@ -74,7 +74,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
-| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | both `:0` and legacy namespace;<br> via [plugin](https://github.com/psi-im/plugins/tree/master/generic/httpuploadplugin) |
+| [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | both `:0` and legacy namespace |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
 | [0372](https://xmpp.org/extensions/xep-0372.html) | References                   | |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
