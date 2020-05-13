@@ -76,6 +76,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
 | [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | both `:0` and legacy namespace |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
+| [0371](https://xmpp.org/extensions/xep-0371.html) | Jingle ICE Transport Method | only for RTP calls in [psimedia](https://github.com/psi-im/psimedia) |
 | [0372](https://xmpp.org/extensions/xep-0372.html) | References                   | |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) |
 | [0385](https://xmpp.org/extensions/xep-0385.html) | Stateless Inline Media Sharing (SIMS) | |
