@@ -1,0 +1,1 @@
+![](http://pix.academ.info/images/img/2020/05/15/67accc28eb1c8ef9f68d123108b71b4c.png)
