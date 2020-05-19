@@ -9,7 +9,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0020](https://xmpp.org/extensions/xep-0020.html) | Feature Negotiation          | only leagcy FT |
 | [0022](https://xmpp.org/extensions/xep-0022.html) | Message Events               | |
 | [0025](https://xmpp.org/extensions/xep-0025.html) | Jabber HTTP Polling          | |
-| [0027](https://xmpp.org/extensions/xep-0027.html) | Current OpenPGP Usage        | |
+| [0027](https://xmpp.org/extensions/xep-0027.html) | Current OpenPGP Usage        | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/openpgpplugin) |
 | [0030](https://xmpp.org/extensions/xep-0030.html) | Service Discovery            | |
 | [0033](https://xmpp.org/extensions/xep-0033.html) | Extended Stanza Addressing   | |
 | [0038](https://xmpp.org/extensions/xep-0038.html) | Icon Styles                  | |
@@ -18,7 +18,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0048](https://xmpp.org/extensions/xep-0048.html) | Bookmarks                    | |
 | [0049](https://xmpp.org/extensions/xep-0049.html) | Private XML Storage          | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/storagenotesplugin) |
 | [0050](https://xmpp.org/extensions/xep-0050.html) | Ad-Hoc Commands              | |
-| [0054](https://xmpp.org/extensions/xep-0054.html) | VCard                        | |
+| [0054](https://xmpp.org/extensions/xep-0054.html) | vCard                        | |
 | [0055](https://xmpp.org/extensions/xep-0055.html) | Jabber Search                | |
 | [0059](https://xmpp.org/extensions/xep-0059.html) | Result Set Management        | |
 | [0060](https://xmpp.org/extensions/xep-0060.html) | Pubsub                       | |
