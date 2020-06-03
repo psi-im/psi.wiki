@@ -78,6 +78,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
 | [0371](https://xmpp.org/extensions/xep-0371.html) | Jingle ICE Transport Method | only for RTP calls in [psimedia](https://github.com/psi-im/psimedia) |
 | [0372](https://xmpp.org/extensions/xep-0372.html) | References                   | |
+| [0380](https://xmpp.org/extensions/xep-0380.html) | Explicit Message Encryption  | incomplete: low level part is ready, information dialogs for user are necessary |
 | [0384](https://xmpp.org/extensions/xep-0384.html) | OMEMO Encryption             | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/omemoplugin) for Psi 2.0 and newer or Psi+ 1.2.235 and newer |
 | [0385](https://xmpp.org/extensions/xep-0385.html) | Stateless Inline Media Sharing (SIMS) | |
 | [0414](https://xmpp.org/extensions/xep-0414.html) | Cryptographic Hash Function Recommendations for XMPP | all of them |
