@@ -73,7 +73,9 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0284](https://xmpp.org/extensions/xep-0284.html) | Shared XML Editing           | |
 | [0300](https://xmpp.org/extensions/xep-0300.html) | Use of Cryptographic Hash Functions in XMPP | |
 | [0308](https://xmpp.org/extensions/xep-0308.html) | Last Message Correction | |
+| [0320](https://xmpp.org/extensions/xep-0320.html) | XEP-0320: Use of DTLS-SRTP in Jingle Sessions | v1.0.0. Just DTLS part but not SRTP |
 | [0334](https://xmpp.org/extensions/xep-0334.html) | Message Processing Hints   | |
+| [0343](https://xmpp.org/extensions/xep-0343.html) | Signaling WebRTC datachannels in Jingle | v0.3.1 |
 | [0363](https://xmpp.org/extensions/xep-0363.html) | HTTP File Upload             | both `:0` and legacy namespace |
 | [0364](https://xmpp.org/extensions/xep-0364.html) | Current Off-the-Record Messaging Usage | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) |
 | [0371](https://xmpp.org/extensions/xep-0371.html) | Jingle ICE Transport Method | only for RTP calls in [psimedia](https://github.com/psi-im/psimedia) |
