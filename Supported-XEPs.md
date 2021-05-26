@@ -60,6 +60,7 @@ This listing might be outdated. For an up-to-date list grep sources.
 | [0199](https://xmpp.org/extensions/xep-0199.html) | Ping                         | |
 | [0202](https://xmpp.org/extensions/xep-0202.html) | Entity Time                  | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/extendedmenuplugin) |
 | [0203](https://xmpp.org/extensions/xep-0203.html) | Delayed Delivery             | |
+| [0215](https://xmpp.org/extensions/xep-0215.html) | External Service Discovery   | 0.7. currently only for file transfer over WebRTC Datachannels |
 | [0221](https://xmpp.org/extensions/xep-0221.html) | Data Forms Media Element     | |
 | [0224](https://xmpp.org/extensions/xep-0224.html) | Attention                    | via [plugin](https://github.com/psi-im/plugins/tree/master/generic/attentionplugin) |
 | [0231](https://xmpp.org/extensions/xep-0231.html) | Bits Of Binary               | |
